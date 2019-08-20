@@ -11,6 +11,7 @@
 
 ## Settings page
 - [ ] There should be no `About` tab present
+- [ ] The `Info & Help` tab should not be present in the main dropdown menu
 - [ ] There should be no link to the MetaMask TOS
 - [ ] There should be no option to opt-in to MetaMetrics telemetry from the `Security` tab
 
