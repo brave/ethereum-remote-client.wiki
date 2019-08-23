@@ -1,0 +1,1 @@
+See https://github.com/brave/brave-browser/wiki/Strings-and-Localization
