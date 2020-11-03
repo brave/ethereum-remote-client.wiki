@@ -1,5 +1,4 @@
 Feel free to copy this into an issue if you want to keep track of items per-milestone.
-Be super sure that <version> is replaced with the version you wish to use.
 
 ### Prerequisites
 
